@@ -1,0 +1,83 @@
+[
+  {
+    "model": "bert-base-uncased",
+    "latency_s": 29.58,
+    "section_completeness": 0.75,
+    "numeric_flags": 1,
+    "groundedness": 0.0
+  },
+  {
+    "model": "distilbert-base-uncased-finetuned-sst-2-english",
+    "latency_s": 2.21,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.5
+  },
+  {
+    "model": "google-bert/bert-base-multilingual-cased",
+    "latency_s": 2.9,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.5
+  },
+  {
+    "model": "FacebookAI/roberta-base",
+    "latency_s": 9.73,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.333
+  },
+  {
+    "model": "albert/albert-base-v2",
+    "error": "no_readme"
+  },
+  {
+    "model": "microsoft/deberta-v3-small",
+    "latency_s": 9.32,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.5
+  },
+  {
+    "model": "distilroberta-base",
+    "latency_s": 10.43,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.0
+  },
+  {
+    "model": "google/electra-small-discriminator",
+    "latency_s": 12.62,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.5
+  },
+  {
+    "model": "xlm-roberta-base",
+    "latency_s": 12.2,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.0
+  },
+  {
+    "model": "facebook/bart-base",
+    "latency_s": 12.16,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.5
+  },
+  {
+    "model": "t5-small",
+    "latency_s": 12.44,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.0
+  },
+  {
+    "model": "google/flan-t5-small",
+    "latency_s": 12.99,
+    "section_completeness": 1.0,
+    "numeric_flags": 0,
+    "groundedness": 0.0
+  }
+]
