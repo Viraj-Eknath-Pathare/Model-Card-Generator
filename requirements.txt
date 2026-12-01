@@ -4,11 +4,10 @@ huggingface-hub==0.21.3
 pydantic>=2.6
 reportlab==4.1.0
 
-# RAG 
+
 langchain-text-splitters
 langchain-community
 chromadb
 sentence-transformers
-
 
 pysqlite3-binary
