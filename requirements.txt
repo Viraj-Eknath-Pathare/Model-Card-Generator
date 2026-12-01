@@ -1,5 +1,6 @@
 streamlit==1.32.0
-groq==0.4.1
+groq>=0.10.0
+httpx==0.24.1
 huggingface-hub==0.21.3
 pydantic>=2.6
 reportlab==4.1.0
