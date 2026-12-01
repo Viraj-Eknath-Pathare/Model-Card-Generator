@@ -4,11 +4,11 @@ huggingface-hub==0.21.3
 pydantic>=2.6
 reportlab==4.1.0
 
-# RAG
-langchain-text-splitters==0.0.1
-langchain-community==0.0.20
-chromadb==0.4.24
-sentence-transformers==2.5.1
+# RAG 
+langchain-text-splitters
+langchain-community
+chromadb
+sentence-transformers
 
-# Tests
-pytest==8.0.0
+
+pysqlite3-binary
