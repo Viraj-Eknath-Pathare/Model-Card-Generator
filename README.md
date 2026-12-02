@@ -4,7 +4,7 @@
 
 An end-to-end Generative AI application that generates Responsible AI documentation (Model Cards & Datasheets) from Hugging Face READMEs. Deployed live on Streamlit Community Cloud.
 
-<img width="733" height="821" alt="Screenshot 2026-12-02 025608" src="https://github.com/user-attachments/assets/68655101-c10f-4008-aecf-b77d3cddf061" />
+<img width="887" height="867" alt="Screenshot 2026-12-02 191346" src="https://github.com/user-attachments/assets/6dee1185-6442-4bd4-b4f9-dac729e4133e" />
 
 
 ## 🏗️ Architecture
